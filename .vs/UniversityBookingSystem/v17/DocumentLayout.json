@@ -3,12 +3,16 @@
   "WorkspaceRootPath": "C:\\Users\\HP\\Desktop\\UniversityBookingSystem\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{885A4A96-06EE-486F-996E-812319D2EEFE}|UniversityBookingSystem.csproj|c:\\users\\hp\\desktop\\universitybookingsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{885A4A96-06EE-486F-996E-812319D2EEFE}|UniversityBookingSystem.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{885A4A96-06EE-486F-996E-812319D2EEFE}|UniversityBookingSystem.csproj|c:\\users\\hp\\desktop\\universitybookingsystem\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{885A4A96-06EE-486F-996E-812319D2EEFE}|UniversityBookingSystem.csproj|solutionrelative:controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{885A4A96-06EE-486F-996E-812319D2EEFE}|UniversityBookingSystem.csproj|c:\\users\\hp\\desktop\\universitybookingsystem\\middleware\\requirepasswordchangemiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{885A4A96-06EE-486F-996E-812319D2EEFE}|UniversityBookingSystem.csproj|solutionrelative:middleware\\requirepasswordchangemiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{885A4A96-06EE-486F-996E-812319D2EEFE}|UniversityBookingSystem.csproj|c:\\users\\hp\\desktop\\universitybookingsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{885A4A96-06EE-486F-996E-812319D2EEFE}|UniversityBookingSystem.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{885A4A96-06EE-486F-996E-812319D2EEFE}|UniversityBookingSystem.csproj|c:\\users\\hp\\desktop\\universitybookingsystem\\migrations\\20251024201533_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -29,10 +33,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{885A4A96-06EE-486F-996E-812319D2EEFE}|UniversityBookingSystem.csproj|c:\\users\\hp\\desktop\\universitybookingsystem\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{885A4A96-06EE-486F-996E-812319D2EEFE}|UniversityBookingSystem.csproj|solutionrelative:controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{885A4A96-06EE-486F-996E-812319D2EEFE}|UniversityBookingSystem.csproj|c:\\users\\hp\\desktop\\universitybookingsystem\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{885A4A96-06EE-486F-996E-812319D2EEFE}|UniversityBookingSystem.csproj|solutionrelative:controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{885A4A96-06EE-486F-996E-812319D2EEFE}|UniversityBookingSystem.csproj|c:\\users\\hp\\desktop\\universitybookingsystem\\views\\admin\\classrooms.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
@@ -86,7 +86,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 7,
           "Children": [
             {
               "$type": "Document",
@@ -96,13 +96,14 @@
               "RelativeDocumentMoniker": "Middleware\\RequirePasswordChangeMiddleware.cs",
               "ToolTip": "C:\\Users\\HP\\Desktop\\UniversityBookingSystem\\Middleware\\RequirePasswordChangeMiddleware.cs",
               "RelativeToolTip": "Middleware\\RequirePasswordChangeMiddleware.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAACsAAAABAAAAAAAAAA==",
+              "ViewState": "AgIAACEAAAAAAAAAAAAkwEQAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-24T20:19:09.612Z"
+              "WhenOpened": "2025-10-24T20:19:09.612Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 2,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\HP\\Desktop\\UniversityBookingSystem\\Program.cs",
               "RelativeDocumentMoniker": "Program.cs",
@@ -110,12 +111,11 @@
               "RelativeToolTip": "Program.cs",
               "ViewState": "AgIAAGAAAAAAAAAAAAAAAHoAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-15T17:27:57.676Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-15T17:27:57.676Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 3,
               "Title": "20251024201533_InitialCreate.cs",
               "DocumentMoniker": "C:\\Users\\HP\\Desktop\\UniversityBookingSystem\\Migrations\\20251024201533_InitialCreate.cs",
               "RelativeDocumentMoniker": "Migrations\\20251024201533_InitialCreate.cs",
@@ -127,7 +127,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 4,
               "Title": "appsettings.json",
               "DocumentMoniker": "C:\\Users\\HP\\Desktop\\UniversityBookingSystem\\appsettings.json",
               "RelativeDocumentMoniker": "appsettings.json",
@@ -139,7 +139,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 5,
               "Title": "Booking.cs",
               "DocumentMoniker": "C:\\Users\\HP\\Desktop\\UniversityBookingSystem\\Models\\Booking.cs",
               "RelativeDocumentMoniker": "Models\\Booking.cs",
@@ -151,7 +151,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 6,
               "Title": "ApplicationUser.cs",
               "DocumentMoniker": "C:\\Users\\HP\\Desktop\\UniversityBookingSystem\\Models\\ApplicationUser.cs",
               "RelativeDocumentMoniker": "Models\\ApplicationUser.cs",
@@ -163,7 +163,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 7,
               "Title": "DashboardController.cs",
               "DocumentMoniker": "C:\\Users\\HP\\Desktop\\UniversityBookingSystem\\Controllers\\DashboardController.cs",
               "RelativeDocumentMoniker": "Controllers\\DashboardController.cs",
@@ -175,15 +175,16 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 0,
               "Title": "AccountController.cs",
               "DocumentMoniker": "C:\\Users\\HP\\Desktop\\UniversityBookingSystem\\Controllers\\AccountController.cs",
               "RelativeDocumentMoniker": "Controllers\\AccountController.cs",
               "ToolTip": "C:\\Users\\HP\\Desktop\\UniversityBookingSystem\\Controllers\\AccountController.cs",
               "RelativeToolTip": "Controllers\\AccountController.cs",
-              "ViewState": "AgIAACYAAAAAAAAAAAAgwC0AAAARAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-15T15:34:27.248Z"
+              "WhenOpened": "2025-10-15T15:34:27.248Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
