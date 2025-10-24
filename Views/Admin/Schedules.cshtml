@@ -1,0 +1,74 @@
+﻿@model IEnumerable<UniversityBookingSystem.Models.ClassSchedule>
+@{
+    ViewData["Title"] = "Class Schedules";
+}
+
+<div class="container my-5">
+    <div class="d-flex justify-content-between align-items-center mb-4">
+        <h2><i class="fas fa-calendar-week"></i> Class Schedules</h2>
+        <a href="@Url.Action("Index")" class="btn btn-secondary">
+            <i class="fas fa-arrow-left"></i> Back to Admin Panel
+        </a>
+    </div>
+
+    <div class="card">
+        <div class="card-body">
+            <div class="table-responsive">
+                <table class="table table-hover">
+                    <thead>
+                        <tr>
+                            <th>Department</th>
+                            <th>Code</th>
+                            <th>Classroom</th>
+                            <th>Day</th>
+                            <th>Time</th>
+                            <th>Instructor</th>
+                            <th>Semester</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @foreach (var schedule in Model)
+                        {
+                            <tr>
+                                <td><strong>@schedule.CourseName</strong></td>
+                                <td>
+                                    <span class="badge bg-info">@schedule.CourseCode</span>
+                                </td>
+                                <td>
+                                    <i class="fas fa-door-open text-primary"></i>
+                                    Room @schedule.Classroom.RoomNumber - @schedule.Classroom.Building
+                                </td>
+                                <td>
+                                    <span class="badge bg-primary">@schedule.DayOfWeek</span>
+                                </td>
+                                <td>
+                                    <i class="fas fa-clock"></i>
+                                    @schedule.StartTime.ToString(@"hh\:mm") - @schedule.EndTime.ToString(@"hh\:mm")
+                                </td>
+                                <td>
+                                    <small>@(schedule.InstructorName ?? "TBA")</small>
+                                </td>
+                                <td>
+                                    <small class="text-muted">
+                                        @schedule.SemesterStartDate.ToString("MMM dd") - @schedule.SemesterEndDate.ToString("MMM dd, yyyy")
+                                    </small>
+                                </td>
+                                <td>
+                                    <span class="badge @(schedule.IsActive ? "bg-success" : "bg-danger")">
+                                        @(schedule.IsActive ? "Active" : "Inactive")
+                                    </span>
+                                </td>
+                            </tr>
+                        }
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    <div class="alert alert-info mt-4">
+        <i class="fas fa-info-circle"></i>
+        <strong>Note:</strong> These are predefined class schedules. Rooms occupied by these schedules will not be available for booking during their scheduled times.
+    </div>
+</div>

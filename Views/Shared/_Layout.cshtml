@@ -1,0 +1,163 @@
+﻿@using Microsoft.Extensions.Localization
+@inject IStringLocalizer<UniversityBookingSystem.Resources.SharedResources> Localizer
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - MetaClass Booking System</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+    <link rel="stylesheet" href="~/css/site-enhanced.css" asp-append-version="true" />
+</head>
+<body>
+    @if (User.Identity?.IsAuthenticated == true)
+    {
+        <nav class="navbar navbar-expand-lg metaclass-navbar">
+            <div class="container">
+                <a class="navbar-brand" href="@Url.Action("Index", "Dashboard")">
+                    <span class="brand-text">METACLASS</span>
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link" href="@Url.Action("Index", "Dashboard")">
+                                <i class="fas fa-home"></i> @Localizer["Dashboard"]
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="@Url.Action("Create", "Booking")">
+                                <i class="fas fa-plus-circle"></i> @Localizer["NewBooking"]
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="@Url.Action("Index", "Booking")">
+                                <i class="fas fa-calendar-alt"></i> @Localizer["MyBookings"]
+                            </a>
+                        </li>
+                        @if (User.IsInRole("Admin"))
+                        {
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle" href="#" id="adminDropdown" role="button" data-bs-toggle="dropdown">
+                                    <i class="fas fa-cog"></i> @Localizer["Admin"]
+                                </a>
+                                <ul class="dropdown-menu">
+                                    <li><a class="dropdown-item" href="@Url.Action("Index", "Admin")"><i class="fas fa-tachometer-alt"></i> @Localizer["AdminPanel"]</a></li>
+                                    <li><a class="dropdown-item" href="@Url.Action("Users", "Admin")"><i class="fas fa-users"></i> @Localizer["ManageUsers"]</a></li>
+                                    <li><a class="dropdown-item" href="@Url.Action("Classrooms", "Admin")"><i class="fas fa-door-open"></i> @Localizer["Classrooms"]</a></li>
+                                    <li><a class="dropdown-item" href="@Url.Action("Equipment", "Admin")"><i class="fas fa-tools"></i> @Localizer["Equipment"]</a></li>
+                                    <li><a class="dropdown-item" href="@Url.Action("Schedules", "Admin")"><i class="fas fa-calendar-week"></i> @Localizer["Schedules"]</a></li>
+                                </ul>
+                            </li>
+                        }
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" id="userDropdown" role="button" data-bs-toggle="dropdown">
+                                <i class="fas fa-user-circle"></i> @Localizer["Account"]
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li>
+                                    <a class="dropdown-item" href="#" id="themeToggle">
+                                        <i class="fas fa-moon"></i> Dark/Light Mode
+                                    </a>
+                                </li>
+                                <li>
+                                    <div class="dropdown-item">
+                                        <i class="fas fa-language"></i>
+                                        <select id="languageSelect" class="form-select form-select-sm d-inline-block w-auto ms-2">
+                                            <option value="en">English</option>
+                                            <option value="ru">Русский</option>
+                                            <option value="hy">Հայերեն</option>
+                                        </select>
+                                    </div>
+                                </li>
+                                <li><hr class="dropdown-divider"></li>
+                                <li><a class="dropdown-item" href="@Url.Action("ChangePassword", "Account")"><i class="fas fa-key"></i> @Localizer["ChangePassword"]</a></li>
+                                <li><hr class="dropdown-divider"></li>
+                                <li>
+                                    <form method="post" action="@Url.Action("Logout", "Account")">
+                                        @Html.AntiForgeryToken()
+                                        <button type="submit" class="dropdown-item"><i class="fas fa-sign-out-alt"></i> @Localizer["Logout"]</button>
+                                    </form>
+                                </li>
+                            </ul>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link position-relative" href="#" id="notificationBell">
+                                <i class="fas fa-bell"></i>
+                                <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger" id="notificationCount" style="display:none;">
+                                    0
+                                </span>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    }
+
+    <main role="main">
+        @if (TempData["SuccessMessage"] != null)
+        {
+            <div class="container mt-3">
+                <div class="alert alert-success alert-dismissible fade show">
+                    <i class="fas fa-check-circle"></i> @TempData["SuccessMessage"]
+                    <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+                </div>
+            </div>
+        }
+        @if (TempData["ErrorMessage"] != null)
+        {
+            <div class="container mt-3">
+                <div class="alert alert-danger alert-dismissible fade show">
+                    <i class="fas fa-exclamation-circle"></i> @TempData["ErrorMessage"]
+                    <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+                </div>
+            </div>
+        }
+        @RenderBody()
+    </main>
+
+    <footer class="metaclass-footer mt-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6 text-center text-md-start">
+                    <p class="mb-0 text-white">&copy; @DateTime.Now.Year - MetaClass University Booking System</p>
+                </div>
+                <div class="col-md-6 text-center text-md-end">
+                    <p class="mb-0 text-white-50">Powered by MetaClass Technology</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Notification Modal -->
+    <div class="modal fade" id="notificationModal" tabindex="-1">
+        <div class="modal-dialog modal-dialog-scrollable">
+            <div class="modal-content">
+                <div class="modal-header bg-metaclass-blue text-white">
+                    <h5 class="modal-title"><i class="fas fa-bell"></i> Notifications</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body" id="notificationList">
+                    <p class="text-center text-muted">No notifications</p>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-sm btn-secondary" id="markAllRead">Mark All as Read</button>
+                    <button type="button" class="btn btn-sm btn-metaclass-blue" data-bs-dismiss="modal">Close</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.0.min.js"></script>
+    <script src="~/js/site.js" asp-append-version="true"></script>
+    <script src="~/js/theme-language.js" asp-append-version="true"></script>
+    <script src="~/js/notifications.js" asp-append-version="true"></script>
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>

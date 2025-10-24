@@ -1,0 +1,149 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  
+  <!-- Navigation -->
+  <data name="Dashboard" xml:space="preserve">
+    <value>Панель управления</value>
+  </data>
+  <data name="NewBooking" xml:space="preserve">
+    <value>Новое бронирование</value>
+  </data>
+  <data name="MyBookings" xml:space="preserve">
+    <value>Мои бронирования</value>
+  </data>
+  <data name="Admin" xml:space="preserve">
+    <value>Администратор</value>
+  </data>
+  <data name="AdminPanel" xml:space="preserve">
+    <value>Панель администратора</value>
+  </data>
+  <data name="ManageUsers" xml:space="preserve">
+    <value>Управление пользователями</value>
+  </data>
+  <data name="Classrooms" xml:space="preserve">
+    <value>Аудитории</value>
+  </data>
+  <data name="Equipment" xml:space="preserve">
+    <value>Оборудование</value>
+  </data>
+  <data name="Schedules" xml:space="preserve">
+    <value>Расписание</value>
+  </data>
+  <data name="Account" xml:space="preserve">
+    <value>Аккаунт</value>
+  </data>
+  <data name="ChangePassword" xml:space="preserve">
+    <value>Изменить пароль</value>
+  </data>
+  <data name="Logout" xml:space="preserve">
+    <value>Выход</value>
+  </data>
+  
+  <!-- Common -->
+  <data name="Welcome" xml:space="preserve">
+    <value>Добро пожаловать</value>
+  </data>
+  <data name="Login" xml:space="preserve">
+    <value>Вход</value>
+  </data>
+  <data name="Email" xml:space="preserve">
+    <value>Электронная почта</value>
+  </data>
+  <data name="Password" xml:space="preserve">
+    <value>Пароль</value>
+  </data>
+  <data name="Save" xml:space="preserve">
+    <value>Сохранить</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>Отмена</value>
+  </data>
+  <data name="Delete" xml:space="preserve">
+    <value>Удалить</value>
+  </data>
+  <data name="Edit" xml:space="preserve">
+    <value>Редактировать</value>
+  </data>
+  <data name="Create" xml:space="preserve">
+    <value>Создать</value>
+  </data>
+  <data name="Search" xml:space="preserve">
+    <value>Поиск</value>
+  </data>
+  <data name="Select" xml:space="preserve">
+    <value>Выбрать</value>
+  </data>
+  
+  <!-- Booking -->
+  <data name="CreateBooking" xml:space="preserve">
+    <value>Создать бронирование</value>
+  </data>
+  <data name="BookingType" xml:space="preserve">
+    <value>Тип бронирования</value>
+  </data>
+  <data name="Classroom" xml:space="preserve">
+    <value>Аудитория</value>
+  </data>
+  <data name="Date" xml:space="preserve">
+    <value>Дата</value>
+  </data>
+  <data name="StartTime" xml:space="preserve">
+    <value>Время начала</value>
+  </data>
+  <data name="EndTime" xml:space="preserve">
+    <value>Время окончания</value>
+  </data>
+  <data name="Course" xml:space="preserve">
+    <value>Курс</value>
+  </data>
+  <data name="CourseCode" xml:space="preserve">
+    <value>Код курса</value>
+  </data>
+  <data name="Notes" xml:space="preserve">
+    <value>Примечания</value>
+  </data>
+  <data name="Pending" xml:space="preserve">
+    <value>Ожидает</value>
+  </data>
+  <data name="Confirmed" xml:space="preserve">
+    <value>Подтверждено</value>
+  </data>
+  <data name="Rejected" xml:space="preserve">
+    <value>Отклонено</value>
+  </data>
+  <data name="Approve" xml:space="preserve">
+    <value>Одобрить</value>
+  </data>
+  <data name="Reject" xml:space="preserve">
+    <value>Отклонить</value>
+  </data>
+  
+  <!-- Status Messages -->
+  <data name="SuccessMessage" xml:space="preserve">
+    <value>Операция выполнена успешно!</value>
+  </data>
+  <data name="ErrorMessage" xml:space="preserve">
+    <value>Произошла ошибка. Пожалуйста, попробуйте еще раз.</value>
+  </data>
+  <data name="BookingCreatedSuccess" xml:space="preserve">
+    <value>Бронирование создано успешно! Ожидается одобрение администратора.</value>
+  </data>
+  <data name="BookingApprovedSuccess" xml:space="preserve">
+    <value>Бронирование одобрено успешно!</value>
+  </data>
+  <data name="PasswordChangedSuccess" xml:space="preserve">
+    <value>Пароль успешно изменен!</value>
+  </data>
+</root>

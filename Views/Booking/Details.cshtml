@@ -1,0 +1,250 @@
+﻿@model UniversityBookingSystem.Models.Booking
+
+@{
+    ViewData["Title"] = "Booking Details";
+    var statusBadge = Model.Status switch
+    {
+        UniversityBookingSystem.Models.BookingStatus.Pending => "bg-warning",
+        UniversityBookingSystem.Models.BookingStatus.Confirmed => "bg-success",
+        UniversityBookingSystem.Models.BookingStatus.Rejected => "bg-danger",
+        UniversityBookingSystem.Models.BookingStatus.Cancelled => "bg-secondary",
+        _ => "bg-secondary"
+    };
+}
+
+<div class="container my-5">
+    <div class="row">
+        <div class="col-md-8 mx-auto">
+            <div class="card">
+                <div class="card-header bg-metaclass-blue text-white d-flex justify-content-between align-items-center">
+                    <h4 class="mb-0">
+                        <i class="fas fa-info-circle"></i> Booking Details
+                    </h4>
+                    <span class="badge @statusBadge">@Model.Status</span>
+                </div>
+                <div class="card-body">
+                    <!-- User Information -->
+                    <div class="mb-4">
+                        <h5><i class="fas fa-user"></i> Teacher Information</h5>
+                        <p class="mb-1"><strong>Name:</strong> @Model.User.FullName</p>
+                        <p class="mb-1"><strong>Email:</strong> @Model.User.Email</p>
+                    </div>
+
+                    <!-- Booking Information -->
+                    <div class="mb-4">
+                        <h5><i class="fas fa-calendar"></i> Booking Information</h5>
+                        <p class="mb-1"><strong>Type:</strong> @Model.Type</p>
+                        <p class="mb-1"><strong>Date:</strong> @Model.Date.ToString("MMMM dd, yyyy")</p>
+                        <p class="mb-1"><strong>Time:</strong> @Model.StartTime.ToString(@"hh\:mm") - @Model.EndTime.ToString(@"hh\:mm")</p>
+                        <p class="mb-1"><strong>Status:</strong> <span class="badge @statusBadge">@Model.Status</span></p>
+                        <p class="mb-1"><strong>Created:</strong> @Model.CreatedAt.ToString("MMMM dd, yyyy HH:mm")</p>
+                        @if (Model.UpdatedAt.HasValue)
+                        {
+                            <p class="mb-1"><strong>Last Updated:</strong> @Model.UpdatedAt.Value.ToString("MMMM dd, yyyy HH:mm")</p>
+                        }
+                    </div>
+
+                    <!-- Classroom Details -->
+                    @if (Model.Type == UniversityBookingSystem.Models.BookingType.Classroom && Model.Classroom != null)
+                    {
+                        <div class="mb-4">
+                            <h5><i class="fas fa-door-open"></i> Classroom Information</h5>
+                            <p class="mb-1"><strong>Building:</strong> @Model.Classroom.Building</p>
+                            <p class="mb-1"><strong>Room Number:</strong> @Model.Classroom.RoomNumber</p>
+                            <p class="mb-1"><strong>Capacity:</strong> @Model.Classroom.Capacity students</p>
+
+                            @* Display equipment from ClassroomEquipments table *@
+                            @if (Model.Classroom.Equipments != null && Model.Classroom.Equipments.Any())
+                            {
+                                <div class="mt-3">
+                                    <strong>Available Equipment:</strong>
+                                    <div class="mt-2">
+                                        @foreach (var equip in Model.Classroom.Equipments)
+                                        {
+                                            <span class="badge @(equip.IsWorking ? "bg-success" : "bg-danger") me-2 mb-1">
+                                                @equip.EquipmentName: @equip.Quantity
+                                                @(equip.IsWorking ? "✓" : "✗")
+                                            </span>
+                                        }
+                                    </div>
+                                </div>
+                            }
+
+                            @if (!string.IsNullOrEmpty(Model.Classroom.AdditionalNotes))
+                            {
+                                <div class="mt-3">
+                                    <strong>Additional Notes:</strong>
+                                    <p class="text-muted">@Model.Classroom.AdditionalNotes</p>
+                                </div>
+                            }
+                        </div>
+
+                        <!-- Course Information -->
+                        @if (Model.BookingCourses != null && Model.BookingCourses.Any())
+                        {
+                            var totalStudents = Model.BookingCourses.Sum(bc => bc.Course.CourseStudents?.Count ?? 0);
+                            <div class="mb-4">
+                                <h5><i class="fas fa-book"></i> Course Information (@Model.BookingCourses.Count Course(s))</h5>
+                                @foreach (var bookingCourse in Model.BookingCourses)
+                                {
+                                    <div class="card mb-2">
+                                        <div class="card-body">
+                                            <h6 class="card-title">@bookingCourse.Course.CourseName</h6>
+                                            <p class="mb-1"><strong>Course Code:</strong> @bookingCourse.Course.CourseCode</p>
+                                            <p class="mb-1"><strong>Students Enrolled:</strong> @bookingCourse.Course.CourseStudents.Count</p>
+
+                                            @if (bookingCourse.Course.CourseStudents.Any())
+                                            {
+                                                <div class="mt-2">
+                                                    <strong>Student List:</strong>
+                                                    <div class="table-responsive mt-2">
+                                                        <table class="table table-sm table-striped">
+                                                            <thead>
+                                                                <tr>
+                                                                    <th>#</th>
+                                                                    <th>Name</th>
+                                                                    <th>Email</th>
+                                                                </tr>
+                                                            </thead>
+                                                            <tbody>
+                                                                @{
+                                                                    int studentIndex = 1;
+                                                                }
+                                                                @foreach (var student in bookingCourse.Course.CourseStudents)
+                                                                {
+                                                                    <tr>
+                                                                        <td>@studentIndex</td>
+                                                                        <td>@student.StudentName</td>
+                                                                        <td>@student.StudentEmail</td>
+                                                                    </tr>
+                                                                    studentIndex++;
+                                                                }
+                                                            </tbody>
+                                                        </table>
+                                                    </div>
+                                                </div>
+                                            }
+                                        </div>
+                                    </div>
+                                }
+                                <div class="alert alert-info mt-2">
+                                    <strong>Total Students Across All Courses:</strong> @totalStudents
+                                </div>
+                            </div>
+                        }
+                        else if (Model.Course != null)
+                        {
+                            <div class="mb-4">
+                                <h5><i class="fas fa-book"></i> Course Information</h5>
+                                <p class="mb-1"><strong>Course Name:</strong> @Model.Course.CourseName</p>
+                                <p class="mb-1"><strong>Course Code:</strong> @Model.Course.CourseCode</p>
+                                <p class="mb-1"><strong>Students Enrolled:</strong> @Model.Course.CourseStudents.Count</p>
+                            </div>
+                        }
+                    }
+
+                    <!-- Equipment Details -->
+                    @if (Model.Type == UniversityBookingSystem.Models.BookingType.Equipment && Model.Equipment != null)
+                    {
+                        <div class="mb-4">
+                            <h5><i class="fas fa-tools"></i> Equipment Information</h5>
+                            <p class="mb-1"><strong>Equipment Name:</strong> @Model.Equipment.Name</p>
+                            <p class="mb-1"><strong>Quantity Requested:</strong> @Model.Quantity</p>
+                            <p class="mb-1"><strong>Total Available:</strong> @Model.Equipment.TotalQuantity</p>
+                            @if (!string.IsNullOrEmpty(Model.EquipmentForClassroom))
+                            {
+                                <p class="mb-1"><strong>For Classroom:</strong> @Model.EquipmentForClassroom</p>
+                            }
+                        </div>
+                    }
+
+                    <!-- Notes -->
+                    @if (!string.IsNullOrEmpty(Model.Notes))
+                    {
+                        <div class="mb-4">
+                            <h5><i class="fas fa-sticky-note"></i> Additional Notes</h5>
+                            <p>@Model.Notes</p>
+                        </div>
+                    }
+
+                    <!-- Rejection Reason -->
+                    @if (Model.Status == UniversityBookingSystem.Models.BookingStatus.Rejected && !string.IsNullOrEmpty(Model.RejectionReason))
+                    {
+                        <div class="mb-4">
+                            <div class="alert alert-danger">
+                                <h5><i class="fas fa-times-circle"></i> Rejection Reason</h5>
+                                <p class="mb-0">@Model.RejectionReason</p>
+                            </div>
+                        </div>
+                    }
+
+                    <!-- Email Status -->
+                    @if (Model.Status == UniversityBookingSystem.Models.BookingStatus.Confirmed)
+                    {
+                        <div class="alert alert-info">
+                            <i class="fas fa-envelope"></i>
+                            @if (Model.EmailSent)
+                            {
+                                <span>Email notifications have been sent to students.</span>
+                            }
+                            else
+                            {
+                                <span>Email notifications are pending.</span>
+                            }
+                        </div>
+                    }
+                </div>
+
+                <!-- Actions -->
+                <div class="card-footer">
+                    @if (Model.Status == UniversityBookingSystem.Models.BookingStatus.Pending)
+                    {
+                        <form asp-action="Approve" asp-route-id="@Model.Id" method="post" class="d-inline">
+                            <button type="submit" class="btn btn-success" onclick="return confirm('Are you sure you want to approve this booking?');">
+                                <i class="fas fa-check"></i> Approve
+                            </button>
+                        </form>
+
+                        <button type="button" class="btn btn-danger" data-bs-toggle="modal" data-bs-target="#rejectModal">
+                            <i class="fas fa-times"></i> Reject
+                        </button>
+                    }
+
+                    <form asp-action="Delete" asp-route-id="@Model.Id" method="post" class="d-inline">
+                        <button type="submit" class="btn btn-outline-danger" onclick="return confirm('Are you sure you want to delete this booking?');">
+                            <i class="fas fa-trash"></i> Delete
+                        </button>
+                    </form>
+
+                    <a href="@Url.Action("Index")" class="btn btn-secondary">
+                        <i class="fas fa-arrow-left"></i> Back to List
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Reject Modal -->
+<div class="modal fade" id="rejectModal" tabindex="-1">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <form asp-action="Reject" asp-route-id="@Model.Id" method="post">
+                <div class="modal-header">
+                    <h5 class="modal-title">Reject Booking</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="mb-3">
+                        <label for="reason" class="form-label">Reason for Rejection</label>
+                        <textarea class="form-control" id="reason" name="reason" rows="3" required></textarea>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancel</button>
+                    <button type="submit" class="btn btn-danger">Reject Booking</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>

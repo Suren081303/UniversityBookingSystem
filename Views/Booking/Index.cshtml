@@ -1,0 +1,201 @@
+﻿@model IEnumerable<UniversityBookingSystem.Models.Booking>
+
+@{
+    ViewData["Title"] = "My Bookings";
+    var statusFilter = ViewBag.StatusFilter as string ?? "all";
+}
+
+<div class="container my-5">
+    <div class="d-flex justify-content-between align-items-center mb-4">
+        <h2><i class="fas fa-calendar-check"></i> My Bookings</h2>
+        <a href="@Url.Action("Create")" class="btn btn-metaclass-orange">
+            <i class="fas fa-plus"></i> New Booking
+        </a>
+    </div>
+
+    @if (TempData["SuccessMessage"] != null)
+    {
+        <div class="alert alert-success alert-dismissible fade show" role="alert">
+            <i class="fas fa-check-circle"></i> @TempData["SuccessMessage"]
+            <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+        </div>
+    }
+
+    @if (TempData["ErrorMessage"] != null)
+    {
+        <div class="alert alert-danger alert-dismissible fade show" role="alert">
+            <i class="fas fa-exclamation-circle"></i> @TempData["ErrorMessage"]
+            <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+        </div>
+    }
+
+    <!-- Status Filter -->
+    <div class="btn-group mb-4" role="group">
+        <a href="@Url.Action("Index", new { status = "all" })"
+           class="btn @(statusFilter == "all" ? "btn-primary" : "btn-outline-primary")">
+            All
+        </a>
+        <a href="@Url.Action("Index", new { status = "pending" })"
+           class="btn @(statusFilter == "pending" ? "btn-warning" : "btn-outline-warning")">
+            Pending
+        </a>
+        <a href="@Url.Action("Index", new { status = "confirmed" })"
+           class="btn @(statusFilter == "confirmed" ? "btn-success" : "btn-outline-success")">
+            Confirmed
+        </a>
+        <a href="@Url.Action("Index", new { status = "rejected" })"
+           class="btn @(statusFilter == "rejected" ? "btn-danger" : "btn-outline-danger")">
+            Rejected
+        </a>
+    </div>
+
+    @if (!Model.Any())
+    {
+        <div class="alert alert-info">
+            <i class="fas fa-info-circle"></i> No bookings found.
+        </div>
+    }
+    else
+    {
+        <div class="row">
+            @foreach (var booking in Model)
+            {
+                var statusBadge = booking.Status switch
+                {
+                    UniversityBookingSystem.Models.BookingStatus.Pending => "bg-warning",
+                    UniversityBookingSystem.Models.BookingStatus.Confirmed => "bg-success",
+                    UniversityBookingSystem.Models.BookingStatus.Rejected => "bg-danger",
+                    UniversityBookingSystem.Models.BookingStatus.Cancelled => "bg-secondary",
+                    _ => "bg-secondary"
+                };
+
+                var typeIcon = booking.Type == UniversityBookingSystem.Models.BookingType.Classroom
+                ? "fa-door-open" : "fa-tools";
+
+                <div class="col-md-6 mb-3">
+                    <div class="card h-100">
+                        <div class="card-header d-flex justify-content-between align-items-center">
+                            <span>
+                                <i class="fas @typeIcon"></i>
+                                @booking.Type Booking
+                            </span>
+                            <span class="badge @statusBadge">@booking.Status</span>
+                        </div>
+                        <div class="card-body">
+                            <h6 class="card-title">
+                                <i class="fas fa-calendar"></i> @booking.Date.ToString("MMMM dd, yyyy")
+                            </h6>
+                            <p class="card-text">
+                                <i class="fas fa-clock"></i>
+                                @booking.StartTime.ToString(@"hh\:mm") - @booking.EndTime.ToString(@"hh\:mm")
+                            </p>
+
+                            @if (booking.Type == UniversityBookingSystem.Models.BookingType.Classroom && booking.Classroom != null)
+                            {
+                                <p class="mb-2">
+                                    <strong><i class="fas fa-map-marker-alt"></i> Location:</strong><br>
+                                    @booking.Classroom.Building - Room @booking.Classroom.RoomNumber
+                                    <br>
+                                    <small class="text-muted">Capacity: @booking.Classroom.Capacity</small>
+                                </p>
+
+                                @* Display equipment from ClassroomEquipments *@
+                                @if (booking.Classroom.Equipments != null && booking.Classroom.Equipments.Any(e => e.IsWorking))
+                                {
+                                    <p class="mb-2">
+                                        <strong><i class="fas fa-tools"></i> Equipment:</strong><br>
+                                        @foreach (var equip in booking.Classroom.Equipments.Where(e => e.IsWorking))
+                                        {
+                                            <span class="badge bg-info me-1">@equip.EquipmentName: @equip.Quantity</span>
+                                        }
+                                    </p>
+                                }
+
+                                @* Display courses *@
+                                @if (booking.BookingCourses != null && booking.BookingCourses.Any())
+                                {
+                                    <p class="mb-2">
+                                        <strong><i class="fas fa-book"></i> Courses:</strong><br>
+                                        @foreach (var bc in booking.BookingCourses)
+                                        {
+                                            <span class="badge bg-primary me-1">
+                                                @bc.Course.CourseName (@bc.Course.CourseStudents.Count students)
+                                            </span>
+                                        }
+                                    </p>
+                                }
+                                else if (booking.Course != null)
+                                {
+                                    <p class="mb-2">
+                                        <strong><i class="fas fa-book"></i> Course:</strong><br>
+                                        <span class="badge bg-primary">@booking.Course.CourseName</span>
+                                    </p>
+                                }
+                            }
+
+                            @if (booking.Type == UniversityBookingSystem.Models.BookingType.Equipment && booking.Equipment != null)
+                            {
+                                <p class="mb-2">
+                                    <strong><i class="fas fa-box"></i> Equipment:</strong><br>
+                                    @booking.Equipment.Name (Qty: @booking.Quantity)
+                                </p>
+                                @if (!string.IsNullOrEmpty(booking.EquipmentForClassroom))
+                                {
+                                    <p class="mb-2">
+                                        <strong>For Classroom:</strong> @booking.EquipmentForClassroom
+                                    </p>
+                                }
+                            }
+
+                            @if (!string.IsNullOrEmpty(booking.Notes))
+                            {
+                                <p class="mb-2">
+                                    <strong><i class="fas fa-sticky-note"></i> Notes:</strong><br>
+                                    <small>@booking.Notes</small>
+                                </p>
+                            }
+
+                            @if (!string.IsNullOrEmpty(booking.RejectionReason))
+                            {
+                                <div class="alert alert-danger mt-2 mb-2">
+                                    <strong>Rejection Reason:</strong> @booking.RejectionReason
+                                </div>
+                            }
+                        </div>
+                        <div class="card-footer">
+                            @if (User.IsInRole("Admin"))
+                            {
+                                <a href="@Url.Action("Details", new { id = booking.Id })" class="btn btn-sm btn-info">
+                                    <i class="fas fa-eye"></i> Details
+                                </a>
+                                @if (booking.Status == UniversityBookingSystem.Models.BookingStatus.Pending)
+                                {
+                                    <form asp-action="Approve" asp-route-id="@booking.Id" method="post" class="d-inline">
+                                        <button type="submit" class="btn btn-sm btn-success">
+                                            <i class="fas fa-check"></i> Approve
+                                        </button>
+                                    </form>
+                                }
+                            }
+
+                            @if (booking.Status == UniversityBookingSystem.Models.BookingStatus.Pending ||
+                                                booking.Status == UniversityBookingSystem.Models.BookingStatus.Confirmed)
+                            {
+                                <form asp-action="Cancel" asp-route-id="@booking.Id" method="post" class="d-inline"
+                                      onsubmit="return confirm('Are you sure you want to cancel this booking?');">
+                                    <button type="submit" class="btn btn-sm btn-warning">
+                                        <i class="fas fa-ban"></i> Cancel
+                                    </button>
+                                </form>
+                            }
+
+                            <small class="text-muted float-end">
+                                Created: @booking.CreatedAt.ToString("MMM dd, yyyy")
+                            </small>
+                        </div>
+                    </div>
+                </div>
+            }
+        </div>
+    }
+</div>

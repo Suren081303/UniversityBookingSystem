@@ -1,0 +1,57 @@
+﻿@{
+    ViewData["Title"] = "Admin Panel";
+}
+
+<div class="hero-section">
+    <div class="container">
+        <h1 class="hero-title">Admin Panel</h1>
+        <p class="hero-subtitle">Manage system resources and users</p>
+    </div>
+</div>
+
+<div class="container my-5">
+    <div class="row g-4">
+        <div class="col-md-4">
+            <a href="@Url.Action("Users")" class="admin-action-card">
+                <i class="fas fa-users fa-3x text-metaclass-blue mb-3"></i>
+                <h4>Manage Users</h4>
+                <p class="text-muted">Add, edit, or remove users and reset passwords</p>
+            </a>
+        </div>
+        <div class="col-md-4">
+            <a href="@Url.Action("Index", "Booking")" class="admin-action-card">
+                <i class="fas fa-calendar-check fa-3x text-metaclass-orange mb-3"></i>
+                <h4>Manage Bookings</h4>
+                <p class="text-muted">Approve, reject, or delete bookings</p>
+            </a>
+        </div>
+        <div class="col-md-4">
+            <a href="@Url.Action("Classrooms")" class="admin-action-card">
+                <i class="fas fa-door-open fa-3x text-metaclass-blue mb-3"></i>
+                <h4>Classrooms</h4>
+                <p class="text-muted">View and manage classroom inventory</p>
+            </a>
+        </div>
+        <div class="col-md-4">
+            <a href="@Url.Action("Equipment")" class="admin-action-card">
+                <i class="fas fa-tools fa-3x text-metaclass-orange mb-3"></i>
+                <h4>Equipment</h4>
+                <p class="text-muted">Manage equipment inventory and availability</p>
+            </a>
+        </div>
+        <div class="col-md-4">
+            <a href="@Url.Action("Schedules")" class="admin-action-card">
+                <i class="fas fa-calendar-week fa-3x text-metaclass-blue mb-3"></i>
+                <h4>Class Schedules</h4>
+                <p class="text-muted">View and manage predefined class schedules</p>
+            </a>
+        </div>
+        <div class="col-md-4">
+            <a href="@Url.Action("Index", "Dashboard")" class="admin-action-card">
+                <i class="fas fa-chart-line fa-3x text-metaclass-orange mb-3"></i>
+                <h4>Dashboard</h4>
+                <p class="text-muted">View system statistics and recent activity</p>
+            </a>
+        </div>
+    </div>
+</div>

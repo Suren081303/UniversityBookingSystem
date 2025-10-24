@@ -1,0 +1,149 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  
+  <!-- Navigation -->
+  <data name="Dashboard" xml:space="preserve">
+    <value>Վահանակ</value>
+  </data>
+  <data name="NewBooking" xml:space="preserve">
+    <value>Նոր ամրագրում</value>
+  </data>
+  <data name="MyBookings" xml:space="preserve">
+    <value>Իմ ամրագրումները</value>
+  </data>
+  <data name="Admin" xml:space="preserve">
+    <value>Ադմին</value>
+  </data>
+  <data name="AdminPanel" xml:space="preserve">
+    <value>Ադմինի վահանակ</value>
+  </data>
+  <data name="ManageUsers" xml:space="preserve">
+    <value>Կառավարել օգտատերերին</value>
+  </data>
+  <data name="Classrooms" xml:space="preserve">
+    <value>Լսարաններ</value>
+  </data>
+  <data name="Equipment" xml:space="preserve">
+    <value>Սարքավորումներ</value>
+  </data>
+  <data name="Schedules" xml:space="preserve">
+    <value>Ժամանակացույց</value>
+  </data>
+  <data name="Account" xml:space="preserve">
+    <value>Հաշիվ</value>
+  </data>
+  <data name="ChangePassword" xml:space="preserve">
+    <value>Փոխել գաղտնաբառը</value>
+  </data>
+  <data name="Logout" xml:space="preserve">
+    <value>Ելք</value>
+  </data>
+  
+  <!-- Common -->
+  <data name="Welcome" xml:space="preserve">
+    <value>Բարի գալուստ</value>
+  </data>
+  <data name="Login" xml:space="preserve">
+    <value>Մուտք</value>
+  </data>
+  <data name="Email" xml:space="preserve">
+    <value>Էլ․ փոստ</value>
+  </data>
+  <data name="Password" xml:space="preserve">
+    <value>Գաղտնաբառ</value>
+  </data>
+  <data name="Save" xml:space="preserve">
+    <value>Պահպանել</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>Չեղարկել</value>
+  </data>
+  <data name="Delete" xml:space="preserve">
+    <value>Ջնջել</value>
+  </data>
+  <data name="Edit" xml:space="preserve">
+    <value>Խմբագրել</value>
+  </data>
+  <data name="Create" xml:space="preserve">
+    <value>Ստեղծել</value>
+  </data>
+  <data name="Search" xml:space="preserve">
+    <value>Փնտրել</value>
+  </data>
+  <data name="Select" xml:space="preserve">
+    <value>Ընտրել</value>
+  </data>
+  
+  <!-- Booking -->
+  <data name="CreateBooking" xml:space="preserve">
+    <value>Ստեղծել ամրագրում</value>
+  </data>
+  <data name="BookingType" xml:space="preserve">
+    <value>Ամրագրման տեսակ</value>
+  </data>
+  <data name="Classroom" xml:space="preserve">
+    <value>Լսարան</value>
+  </data>
+  <data name="Date" xml:space="preserve">
+    <value>Ամսաթիվ</value>
+  </data>
+  <data name="StartTime" xml:space="preserve">
+    <value>Սկզբի ժամ</value>
+  </data>
+  <data name="EndTime" xml:space="preserve">
+    <value>Ավարտի ժամ</value>
+  </data>
+  <data name="Course" xml:space="preserve">
+    <value>Դասընթաց</value>
+  </data>
+  <data name="CourseCode" xml:space="preserve">
+    <value>Դասընթացի կոդ</value>
+  </data>
+  <data name="Notes" xml:space="preserve">
+    <value>Նշումներ</value>
+  </data>
+  <data name="Pending" xml:space="preserve">
+    <value>Սպասման մեջ</value>
+  </data>
+  <data name="Confirmed" xml:space="preserve">
+    <value>Հաստատված</value>
+  </data>
+  <data name="Rejected" xml:space="preserve">
+    <value>Մերժված</value>
+  </data>
+  <data name="Approve" xml:space="preserve">
+    <value>Հաստատել</value>
+  </data>
+  <data name="Reject" xml:space="preserve">
+    <value>Մերժել</value>
+  </data>
+  
+  <!-- Status Messages -->
+  <data name="SuccessMessage" xml:space="preserve">
+    <value>Գործողությունը հաջողությամբ կատարվեց!</value>
+  </data>
+  <data name="ErrorMessage" xml:space="preserve">
+    <value>Սխալ է տեղի ունեցել: Խնդրում ենք կրկին փորձել:</value>
+  </data>
+  <data name="BookingCreatedSuccess" xml:space="preserve">
+    <value>Ամրագրումը հաջողությամբ ստեղծվեց: Սպասում է ադմինի հաստատմանը:</value>
+  </data>
+  <data name="BookingApprovedSuccess" xml:space="preserve">
+    <value>Ամրագրումը հաջողությամբ հաստատվեց!</value>
+  </data>
+  <data name="PasswordChangedSuccess" xml:space="preserve">
+    <value>Գաղտնաբառը հաջողությամբ փոխվեց!</value>
+  </data>
+</root>

@@ -1,0 +1,21 @@
+{
+  "ShowEmptyProjects": false,
+  "SelectedGroups": [],
+  "ExpandedProjects": [],
+  "EnableSpellChecker": true,
+  "ColumnOrder": [
+    "name",
+    "type",
+    "neutral-value",
+    "neutral-comment",
+    "ru",
+    "hy",
+    "hy-AM"
+  ],
+  "VisibleColumnKeys": [
+    "ru",
+    "name",
+    "hy",
+    "hy-AM"
+  ]
+}

@@ -1,0 +1,179 @@
+﻿@{
+    ViewData["Title"] = "Create Booking";
+}
+
+<div class="container my-5">
+    <div class="row">
+        <div class="col-md-8 mx-auto">
+            <div class="card">
+                <div class="card-header bg-metaclass-blue text-white">
+                    <h4 class="mb-0"><i class="fas fa-calendar-plus"></i> Create New Booking</h4>
+                </div>
+                <div class="card-body">
+                    <form id="bookingForm">
+                        @Html.AntiForgeryToken()
+
+                        <div class="mb-4">
+                            <label class="form-label"><strong>Booking Type</strong></label>
+                            <div class="btn-group w-100" role="group">
+                                <input type="radio" class="btn-check" name="bookingType" id="typeClassroom" value="0" checked>
+                                <label class="btn btn-outline-primary" for="typeClassroom">
+                                    <i class="fas fa-door-open"></i> Classroom
+                                </label>
+                                <input type="radio" class="btn-check" name="bookingType" id="typeEquipment" value="1">
+                                <label class="btn btn-outline-primary" for="typeEquipment">
+                                    <i class="fas fa-tools"></i> Equipment
+                                </label>
+                            </div>
+                        </div>
+
+                        <div class="row mb-3">
+                            <div class="col-md-4">
+                                <label for="date" class="form-label">Date</label>
+                                <input type="date" class="form-control" id="date" required min="@DateTime.Now.ToString("yyyy-MM-dd")">
+                            </div>
+                            <div class="col-md-4">
+                                <label for="startTime" class="form-label">Start Time</label>
+                                <input type="time" class="form-control" id="startTime" required>
+                            </div>
+                            <div class="col-md-4">
+                                <label for="endTime" class="form-label">End Time</label>
+                                <input type="time" class="form-control" id="endTime" required>
+                            </div>
+                        </div>
+
+                        <!-- Classroom Fields -->
+                        <div id="classroomFields">
+                            <!-- MULTIPLE COURSE SELECTION -->
+                            <div class="mb-3">
+                                <label class="form-label">
+                                    <strong>Courses</strong> <span class="text-danger">*</span>
+                                </label>
+                                <div class="card">
+                                    <div class="card-body" style="max-height: 300px; overflow-y: auto;">
+                                        @foreach (var course in ViewBag.Courses as List<UniversityBookingSystem.Models.Course>)
+                                        {
+                                            <div class="form-check mb-2">
+                                                <input class="form-check-input course-checkbox" type="checkbox"
+                                                       value="@course.Id" id="course_@course.Id">
+                                                <label class="form-check-label" for="course_@course.Id">
+                                                    <strong>@course.CourseName</strong> (@course.CourseCode)
+                                                    <br>
+                                                    <small class="text-muted">Students: @course.StudentCount</small>
+                                                </label>
+                                            </div>
+                                        }
+                                    </div>
+                                </div>
+                                <small class="text-muted">
+                                    <i class="fas fa-info-circle"></i> Select one or more courses for this classroom booking
+                                </small>
+                                <div id="selectedCoursesInfo" class="mt-2"></div>
+                            </div>
+
+                            <h5 class="mb-3 mt-4">Search Available Classrooms</h5>
+                            <div class="row mb-3">
+                                <div class="col-md-6">
+                                    <label for="building" class="form-label">Building (Optional)</label>
+                                    <select class="form-select" id="building">
+                                        <option value="">All Buildings</option>
+                                        @foreach (var building in ViewBag.Buildings as List<string>)
+                                        {
+                                            <option value="@building">@building</option>
+                                        }
+                                    </select>
+                                </div>
+                                <div class="col-md-6">
+                                    <label for="minCapacity" class="form-label">Min Capacity (Optional)</label>
+                                    <input type="number" class="form-control" id="minCapacity" min="1" placeholder="e.g., 30">
+                                </div>
+                            </div>
+
+                            <!-- NEW: Equipment Filter -->
+                            <div class="row mb-3">
+                                <div class="col-md-8">
+                                    <label for="equipmentFilter" class="form-label">Required Equipment (Optional)</label>
+                                    <select class="form-select" id="equipmentFilter">
+                                        <option value="">Any Equipment</option>
+                                        @foreach (var equipType in ViewBag.EquipmentTypes as List<string>)
+                                        {
+                                            <option value="@equipType">@equipType</option>
+                                        }
+                                    </select>
+                                </div>
+                                <div class="col-md-4">
+                                    <label for="equipmentQty" class="form-label">Min Quantity</label>
+                                    <input type="number" class="form-control" id="equipmentQty" min="1" placeholder="1">
+                                </div>
+                            </div>
+
+                            <div class="mb-3">
+                                <button type="button" class="btn btn-metaclass-orange w-100" id="searchClassrooms">
+                                    <i class="fas fa-search"></i> Search Classrooms
+                                </button>
+                            </div>
+
+                            <div id="classroomResults" class="mb-3" style="display:none;">
+                                <label class="form-label"><strong>Available Classrooms</strong></label>
+                                <div id="classroomList"></div>
+                            </div>
+
+                            <input type="hidden" id="selectedClassroom">
+                        </div>
+
+                        <!-- Equipment Fields -->
+                        <div id="equipmentFields" style="display:none;">
+                            <h5 class="mb-3">Select Equipment</h5>
+                            <div class="row mb-3">
+                                <div class="col-md-8">
+                                    <label for="equipmentSelect" class="form-label">Equipment</label>
+                                    <select class="form-select" id="equipmentSelect">
+                                        <option value="">Select Equipment</option>
+                                        @foreach (var equipment in ViewBag.Equipment as List<UniversityBookingSystem.Models.Equipment>)
+                                        {
+                                            <option value="@equipment.Id" data-total="@equipment.TotalQuantity">
+                                                @equipment.Name (Available: @equipment.TotalQuantity)
+                                            </option>
+                                        }
+                                    </select>
+                                </div>
+                                <div class="col-md-4">
+                                    <label for="quantity" class="form-label">Quantity</label>
+                                    <input type="number" class="form-control" id="quantity" min="1" placeholder="1">
+                                </div>
+                            </div>
+
+                            <div class="mb-3">
+                                <label for="equipmentClassroom" class="form-label">
+                                    Classroom (Optional)
+                                </label>
+                                <input type="text" class="form-control" id="equipmentClassroom" placeholder="e.g., Room 101, Lab-1">
+                                <small class="text-muted">Specify which classroom this equipment is for (optional)</small>
+                            </div>
+
+                            <div id="equipmentAvailability" class="alert alert-info" style="display:none;"></div>
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="notes" class="form-label">Notes (Optional)</label>
+                            <textarea class="form-control" id="notes" rows="3" placeholder="Any additional information..."></textarea>
+                        </div>
+
+                        <div class="d-grid gap-2">
+                            <button type="submit" class="btn btn-metaclass-orange btn-lg" id="submitBtn">
+                                <i class="fas fa-check"></i> Create Booking
+                            </button>
+                            <a href="@Url.Action("Index", "Booking")" class="btn btn-secondary">
+                                <i class="fas fa-times"></i> Cancel
+                            </a>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <script src="~/js/booking.js"></script>
+}
