@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>My Bookings - MetaClass</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet"/>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet"/>
+  <link href="css/site-enhanced.css" rel="stylesheet"/>
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg metaclass-navbar bg-white shadow-sm">
+    <div class="container">
+      <a class="navbar-brand" href="index.html"><span class="brand-text">METACLASS</span></a>
+      <div class="ms-auto">
+        <a href="admin.html" class="btn btn-light"><i class="fas fa-cog"></i> Admin</a>
+      </div>
+    </div>
+  </nav>
+
+  <div class="container my-5">
+    <div class="d-flex justify-content-between align-items-center mb-4">
+      <h2><i class="fas fa-calendar-check"></i> My Bookings</h2>
+      <a href="#" class="btn btn-metaclass-orange"><i class="fas fa-plus"></i> New Booking</a>
+    </div>
+
+    <div class="btn-group mb-4" role="group">
+      <button class="btn btn-primary">All</button>
+      <button class="btn btn-outline-warning">Pending</button>
+      <button class="btn btn-outline-success">Confirmed</button>
+      <button class="btn btn-outline-danger">Rejected</button>
+    </div>
+
+    <div class="row">
+      <!-- Sample booking card -->
+      <div class="col-md-6 mb-3">
+        <div class="card h-100">
+          <div class="card-header d-flex justify-content-between align-items-center">
+            <span><i class="fas fa-door-open"></i> Classroom Booking</span>
+            <span class="badge bg-warning">Pending</span>
+          </div>
+          <div class="card-body">
+            <h6 class="card-title"><i class="fas fa-calendar"></i> October 28, 2025</h6>
+            <p class="card-text"><i class="fas fa-clock"></i> 09:00 - 11:00</p>
+            <p class="mb-2"><strong><i class="fas fa-map-marker-alt"></i> Location:</strong><br> Building A - Room 101<br><small class="text-muted">Capacity: 30</small></p>
+            <p class="mb-2"><strong><i class="fas fa-tools"></i> Equipment:</strong><br><span class="badge bg-info me-1">Projector: 1</span></p>
+          </div>
+          <div class="card-footer">
+            <button class="btn btn-sm btn-warning" onclick="alert('Cancel demo')"><i class="fas fa-ban"></i> Cancel</button>
+            <small class="text-muted float-end">Created: Oct 20, 2025</small>
+          </div>
+        </div>
+      </div>
+
+      <!-- Confirmed booking -->
+      <div class="col-md-6 mb-3">
+        <div class="card h-100">
+          <div class="card-header d-flex justify-content-between align-items-center">
+            <span><i class="fas fa-tools"></i> Equipment Booking</span>
+            <span class="badge bg-success">Confirmed</span>
+          </div>
+          <div class="card-body">
+            <h6 class="card-title"><i class="fas fa-calendar"></i> November 02, 2025</h6>
+            <p class="card-text"><i class="fas fa-clock"></i> 14:00 - 16:00</p>
+            <p class="mb-2"><strong><i class="fas fa-box"></i> Equipment:</strong><br> Wireless Microphones (Qty: 4)</p>
+            <p class="mb-2"><strong><i class="fas fa-sticky-note"></i> Notes:</strong><br><small>For guest lecture</small></p>
+          </div>
+          <div class="card-footer">
+            <button class="btn btn-sm btn-warning" onclick="alert('Cancel demo')"><i class="fas fa-ban"></i> Cancel</button>
+            <small class="text-muted float-end">Created: Oct 21, 2025</small>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <footer class="metaclass-footer">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-6 text-center text-md-start">
+          <p class="mb-0 text-white">&copy; <span id="year3"></span> - MetaClass University Booking System</p>
+        </div>
+        <div class="col-md-6 text-center text-md-end">
+          <p class="mb-0 text-white-50">Powered by MetaClass Technology</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/site.js"></script>
+  <script src="js/notifications.js"></script>
+</body>
+</html>

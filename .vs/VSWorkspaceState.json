@@ -1,8 +1,8 @@
 {
   "ExpandedNodes": [
     "",
-    "\\Middleware"
+    "\\Controllers"
   ],
-  "SelectedNode": "\\UniversityBookingSystem.sln",
+  "SelectedNode": "\\Controllers\\AccountController.cs",
   "PreviewInSolutionExplorer": false
 }

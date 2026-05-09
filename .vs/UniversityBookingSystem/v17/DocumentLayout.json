@@ -1,82 +1,42 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\HP\\Desktop\\UniversityBookingSystem\\",
+  "WorkspaceRootPath": "D:\\Projects_Kursayin\\UniversityBookingSystemLast\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{885A4A96-06EE-486F-996E-812319D2EEFE}|UniversityBookingSystem.csproj|c:\\users\\hp\\desktop\\universitybookingsystem\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{885A4A96-06EE-486F-996E-812319D2EEFE}|UniversityBookingSystem.csproj|solutionrelative:controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{885A4A96-06EE-486F-996E-812319D2EEFE}|UniversityBookingSystem.csproj|d:\\projects_kursayin\\universitybookingsystemlast\\frontend\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{885A4A96-06EE-486F-996E-812319D2EEFE}|UniversityBookingSystem.csproj|solutionrelative:frontend\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{885A4A96-06EE-486F-996E-812319D2EEFE}|UniversityBookingSystem.csproj|c:\\users\\hp\\desktop\\universitybookingsystem\\middleware\\requirepasswordchangemiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{885A4A96-06EE-486F-996E-812319D2EEFE}|UniversityBookingSystem.csproj|solutionrelative:middleware\\requirepasswordchangemiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{885A4A96-06EE-486F-996E-812319D2EEFE}|UniversityBookingSystem.csproj|d:\\projects_kursayin\\universitybookingsystemlast\\frontend\\js\\notifications.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{885A4A96-06EE-486F-996E-812319D2EEFE}|UniversityBookingSystem.csproj|solutionrelative:frontend\\js\\notifications.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{885A4A96-06EE-486F-996E-812319D2EEFE}|UniversityBookingSystem.csproj|c:\\users\\hp\\desktop\\universitybookingsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{885A4A96-06EE-486F-996E-812319D2EEFE}|UniversityBookingSystem.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{885A4A96-06EE-486F-996E-812319D2EEFE}|UniversityBookingSystem.csproj|d:\\projects_kursayin\\universitybookingsystemlast\\frontend\\js\\theme-language.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{885A4A96-06EE-486F-996E-812319D2EEFE}|UniversityBookingSystem.csproj|solutionrelative:frontend\\js\\theme-language.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{885A4A96-06EE-486F-996E-812319D2EEFE}|UniversityBookingSystem.csproj|c:\\users\\hp\\desktop\\universitybookingsystem\\migrations\\20251024201533_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{885A4A96-06EE-486F-996E-812319D2EEFE}|UniversityBookingSystem.csproj|solutionrelative:migrations\\20251024201533_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{885A4A96-06EE-486F-996E-812319D2EEFE}|UniversityBookingSystem.csproj|d:\\projects_kursayin\\universitybookingsystemlast\\frontend\\js\\site.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{885A4A96-06EE-486F-996E-812319D2EEFE}|UniversityBookingSystem.csproj|solutionrelative:frontend\\js\\site.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{885A4A96-06EE-486F-996E-812319D2EEFE}|UniversityBookingSystem.csproj|c:\\users\\hp\\desktop\\universitybookingsystem\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{885A4A96-06EE-486F-996E-812319D2EEFE}|UniversityBookingSystem.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+      "AbsoluteMoniker": "D:0:0:{885A4A96-06EE-486F-996E-812319D2EEFE}|UniversityBookingSystem.csproj|d:\\projects_kursayin\\universitybookingsystemlast\\frontend\\css\\site-enhanced.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{885A4A96-06EE-486F-996E-812319D2EEFE}|UniversityBookingSystem.csproj|solutionrelative:frontend\\css\\site-enhanced.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{885A4A96-06EE-486F-996E-812319D2EEFE}|UniversityBookingSystem.csproj|c:\\users\\hp\\desktop\\universitybookingsystem\\models\\booking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{885A4A96-06EE-486F-996E-812319D2EEFE}|UniversityBookingSystem.csproj|solutionrelative:models\\booking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{885A4A96-06EE-486F-996E-812319D2EEFE}|UniversityBookingSystem.csproj|d:\\projects_kursayin\\universitybookingsystemlast\\frontend\\admin.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{885A4A96-06EE-486F-996E-812319D2EEFE}|UniversityBookingSystem.csproj|solutionrelative:frontend\\admin.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{885A4A96-06EE-486F-996E-812319D2EEFE}|UniversityBookingSystem.csproj|c:\\users\\hp\\desktop\\universitybookingsystem\\models\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{885A4A96-06EE-486F-996E-812319D2EEFE}|UniversityBookingSystem.csproj|solutionrelative:models\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{885A4A96-06EE-486F-996E-812319D2EEFE}|UniversityBookingSystem.csproj|d:\\projects_kursayin\\universitybookingsystemlast\\frontend\\bookings.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{885A4A96-06EE-486F-996E-812319D2EEFE}|UniversityBookingSystem.csproj|solutionrelative:frontend\\bookings.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{885A4A96-06EE-486F-996E-812319D2EEFE}|UniversityBookingSystem.csproj|c:\\users\\hp\\desktop\\universitybookingsystem\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{885A4A96-06EE-486F-996E-812319D2EEFE}|UniversityBookingSystem.csproj|solutionrelative:controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{885A4A96-06EE-486F-996E-812319D2EEFE}|UniversityBookingSystem.csproj|d:\\projects_kursayin\\universitybookingsystemlast\\frontend\\change-password.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{885A4A96-06EE-486F-996E-812319D2EEFE}|UniversityBookingSystem.csproj|solutionrelative:frontend\\change-password.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{885A4A96-06EE-486F-996E-812319D2EEFE}|UniversityBookingSystem.csproj|c:\\users\\hp\\desktop\\universitybookingsystem\\views\\admin\\classrooms.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{885A4A96-06EE-486F-996E-812319D2EEFE}|UniversityBookingSystem.csproj|solutionrelative:views\\admin\\classrooms.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{885A4A96-06EE-486F-996E-812319D2EEFE}|UniversityBookingSystem.csproj|c:\\users\\hp\\desktop\\universitybookingsystem\\services\\ibookingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{885A4A96-06EE-486F-996E-812319D2EEFE}|UniversityBookingSystem.csproj|solutionrelative:services\\ibookingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{885A4A96-06EE-486F-996E-812319D2EEFE}|UniversityBookingSystem.csproj|c:\\users\\hp\\desktop\\universitybookingsystem\\services\\bookingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{885A4A96-06EE-486F-996E-812319D2EEFE}|UniversityBookingSystem.csproj|solutionrelative:services\\bookingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{885A4A96-06EE-486F-996E-812319D2EEFE}|UniversityBookingSystem.csproj|c:\\users\\hp\\desktop\\universitybookingsystem\\views\\booking\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{885A4A96-06EE-486F-996E-812319D2EEFE}|UniversityBookingSystem.csproj|solutionrelative:views\\booking\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{885A4A96-06EE-486F-996E-812319D2EEFE}|UniversityBookingSystem.csproj|c:\\users\\hp\\desktop\\universitybookingsystem\\data\\dbinitializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{885A4A96-06EE-486F-996E-812319D2EEFE}|UniversityBookingSystem.csproj|solutionrelative:data\\dbinitializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{885A4A96-06EE-486F-996E-812319D2EEFE}|UniversityBookingSystem.csproj|c:\\users\\hp\\desktop\\universitybookingsystem\\models\\equipment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{885A4A96-06EE-486F-996E-812319D2EEFE}|UniversityBookingSystem.csproj|solutionrelative:models\\equipment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{885A4A96-06EE-486F-996E-812319D2EEFE}|UniversityBookingSystem.csproj|c:\\users\\hp\\desktop\\universitybookingsystem\\wwwroot\\js\\booking.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
-      "RelativeMoniker": "D:0:0:{885A4A96-06EE-486F-996E-812319D2EEFE}|UniversityBookingSystem.csproj|solutionrelative:wwwroot\\js\\booking.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{885A4A96-06EE-486F-996E-812319D2EEFE}|UniversityBookingSystem.csproj|c:\\users\\hp\\desktop\\universitybookingsystem\\controllers\\bookingcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{885A4A96-06EE-486F-996E-812319D2EEFE}|UniversityBookingSystem.csproj|solutionrelative:controllers\\bookingcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{885A4A96-06EE-486F-996E-812319D2EEFE}|UniversityBookingSystem.csproj|c:\\users\\hp\\desktop\\universitybookingsystem\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{885A4A96-06EE-486F-996E-812319D2EEFE}|UniversityBookingSystem.csproj|solutionrelative:data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{885A4A96-06EE-486F-996E-812319D2EEFE}|UniversityBookingSystem.csproj|c:\\users\\hp\\desktop\\universitybookingsystem\\models\\classroomequipment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{885A4A96-06EE-486F-996E-812319D2EEFE}|UniversityBookingSystem.csproj|solutionrelative:models\\classroomequipment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{885A4A96-06EE-486F-996E-812319D2EEFE}|UniversityBookingSystem.csproj|c:\\users\\hp\\desktop\\universitybookingsystem\\models\\classroom.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{885A4A96-06EE-486F-996E-812319D2EEFE}|UniversityBookingSystem.csproj|solutionrelative:models\\classroom.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{885A4A96-06EE-486F-996E-812319D2EEFE}|UniversityBookingSystem.csproj|d:\\projects_kursayin\\universitybookingsystemlast\\frontend\\login.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{885A4A96-06EE-486F-996E-812319D2EEFE}|UniversityBookingSystem.csproj|solutionrelative:frontend\\login.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     }
   ],
   "DocumentGroupContainers": [
@@ -86,237 +46,116 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 7,
+          "SelectedChildIndex": 8,
           "Children": [
             {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "RequirePasswordChangeMiddleware.cs",
-              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\UniversityBookingSystem\\Middleware\\RequirePasswordChangeMiddleware.cs",
-              "RelativeDocumentMoniker": "Middleware\\RequirePasswordChangeMiddleware.cs",
-              "ToolTip": "C:\\Users\\HP\\Desktop\\UniversityBookingSystem\\Middleware\\RequirePasswordChangeMiddleware.cs",
-              "RelativeToolTip": "Middleware\\RequirePasswordChangeMiddleware.cs",
-              "ViewState": "AgIAACEAAAAAAAAAAAAkwEQAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-24T20:19:09.612Z",
-              "EditorCaption": ""
+              "Title": "notifications.js",
+              "DocumentMoniker": "D:\\Projects_Kursayin\\UniversityBookingSystemLast\\frontend\\js\\notifications.js",
+              "RelativeDocumentMoniker": "frontend\\js\\notifications.js",
+              "ToolTip": "D:\\Projects_Kursayin\\UniversityBookingSystemLast\\frontend\\js\\notifications.js",
+              "RelativeToolTip": "frontend\\js\\notifications.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-10-27T06:57:45.591Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\UniversityBookingSystem\\Program.cs",
-              "RelativeDocumentMoniker": "Program.cs",
-              "ToolTip": "C:\\Users\\HP\\Desktop\\UniversityBookingSystem\\Program.cs",
-              "RelativeToolTip": "Program.cs",
-              "ViewState": "AgIAAGAAAAAAAAAAAAAAAHoAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-15T17:27:57.676Z"
+              "Title": "theme-language.js",
+              "DocumentMoniker": "D:\\Projects_Kursayin\\UniversityBookingSystemLast\\frontend\\js\\theme-language.js",
+              "RelativeDocumentMoniker": "frontend\\js\\theme-language.js",
+              "ToolTip": "D:\\Projects_Kursayin\\UniversityBookingSystemLast\\frontend\\js\\theme-language.js",
+              "RelativeToolTip": "frontend\\js\\theme-language.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-10-27T06:57:43.589Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 3,
-              "Title": "20251024201533_InitialCreate.cs",
-              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\UniversityBookingSystem\\Migrations\\20251024201533_InitialCreate.cs",
-              "RelativeDocumentMoniker": "Migrations\\20251024201533_InitialCreate.cs",
-              "ToolTip": "C:\\Users\\HP\\Desktop\\UniversityBookingSystem\\Migrations\\20251024201533_InitialCreate.cs",
-              "RelativeToolTip": "Migrations\\20251024201533_InitialCreate.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-24T20:15:33.964Z"
+              "Title": "site.js",
+              "DocumentMoniker": "D:\\Projects_Kursayin\\UniversityBookingSystemLast\\frontend\\js\\site.js",
+              "RelativeDocumentMoniker": "frontend\\js\\site.js",
+              "ToolTip": "D:\\Projects_Kursayin\\UniversityBookingSystemLast\\frontend\\js\\site.js",
+              "RelativeToolTip": "frontend\\js\\site.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-10-27T06:57:41.466Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 4,
-              "Title": "appsettings.json",
-              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\UniversityBookingSystem\\appsettings.json",
-              "RelativeDocumentMoniker": "appsettings.json",
-              "ToolTip": "C:\\Users\\HP\\Desktop\\UniversityBookingSystem\\appsettings.json",
-              "RelativeToolTip": "appsettings.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAoAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2025-10-24T20:11:03.096Z"
+              "Title": "site-enhanced.css",
+              "DocumentMoniker": "D:\\Projects_Kursayin\\UniversityBookingSystemLast\\frontend\\css\\site-enhanced.css",
+              "RelativeDocumentMoniker": "frontend\\css\\site-enhanced.css",
+              "ToolTip": "D:\\Projects_Kursayin\\UniversityBookingSystemLast\\frontend\\css\\site-enhanced.css",
+              "RelativeToolTip": "frontend\\css\\site-enhanced.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFIAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-10-27T06:57:36.896Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 5,
-              "Title": "Booking.cs",
-              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\UniversityBookingSystem\\Models\\Booking.cs",
-              "RelativeDocumentMoniker": "Models\\Booking.cs",
-              "ToolTip": "C:\\Users\\HP\\Desktop\\UniversityBookingSystem\\Models\\Booking.cs",
-              "RelativeToolTip": "Models\\Booking.cs",
-              "ViewState": "AgIAAAUAAAAAAAAAAAAxwAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-15T17:01:46.735Z"
+              "Title": "admin.html",
+              "DocumentMoniker": "D:\\Projects_Kursayin\\UniversityBookingSystemLast\\frontend\\admin.html",
+              "RelativeDocumentMoniker": "frontend\\admin.html",
+              "ToolTip": "D:\\Projects_Kursayin\\UniversityBookingSystemLast\\frontend\\admin.html",
+              "RelativeToolTip": "frontend\\admin.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAE0AAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2025-10-27T06:57:26.827Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 6,
-              "Title": "ApplicationUser.cs",
-              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\UniversityBookingSystem\\Models\\ApplicationUser.cs",
-              "RelativeDocumentMoniker": "Models\\ApplicationUser.cs",
-              "ToolTip": "C:\\Users\\HP\\Desktop\\UniversityBookingSystem\\Models\\ApplicationUser.cs",
-              "RelativeToolTip": "Models\\ApplicationUser.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAwAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-15T16:17:30.44Z"
+              "Title": "bookings.html",
+              "DocumentMoniker": "D:\\Projects_Kursayin\\UniversityBookingSystemLast\\frontend\\bookings.html",
+              "RelativeDocumentMoniker": "frontend\\bookings.html",
+              "ToolTip": "D:\\Projects_Kursayin\\UniversityBookingSystemLast\\frontend\\bookings.html",
+              "RelativeToolTip": "frontend\\bookings.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAF4AAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2025-10-27T06:57:21.495Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 7,
-              "Title": "DashboardController.cs",
-              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\UniversityBookingSystem\\Controllers\\DashboardController.cs",
-              "RelativeDocumentMoniker": "Controllers\\DashboardController.cs",
-              "ToolTip": "C:\\Users\\HP\\Desktop\\UniversityBookingSystem\\Controllers\\DashboardController.cs",
-              "RelativeToolTip": "Controllers\\DashboardController.cs",
-              "ViewState": "AgIAAC0AAAAAAAAAAAAYwDoAAAAiAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-15T15:15:34.903Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "AccountController.cs",
-              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\UniversityBookingSystem\\Controllers\\AccountController.cs",
-              "RelativeDocumentMoniker": "Controllers\\AccountController.cs",
-              "ToolTip": "C:\\Users\\HP\\Desktop\\UniversityBookingSystem\\Controllers\\AccountController.cs",
-              "RelativeToolTip": "Controllers\\AccountController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAJAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-15T15:34:27.248Z",
-              "EditorCaption": ""
+              "Title": "change-password.html",
+              "DocumentMoniker": "D:\\Projects_Kursayin\\UniversityBookingSystemLast\\frontend\\change-password.html",
+              "RelativeDocumentMoniker": "frontend\\change-password.html",
+              "ToolTip": "D:\\Projects_Kursayin\\UniversityBookingSystemLast\\frontend\\change-password.html",
+              "RelativeToolTip": "frontend\\change-password.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAE0AAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2025-10-27T06:57:16.562Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 8,
-              "Title": "Classrooms.cshtml",
-              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\UniversityBookingSystem\\Views\\Admin\\Classrooms.cshtml",
-              "RelativeDocumentMoniker": "Views\\Admin\\Classrooms.cshtml",
-              "ToolTip": "C:\\Users\\HP\\Desktop\\UniversityBookingSystem\\Views\\Admin\\Classrooms.cshtml",
-              "RelativeToolTip": "Views\\Admin\\Classrooms.cshtml",
-              "ViewState": "AgIAABoAAAAAAAAAAAAqwB4AAAAYAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-10-14T06:20:53.001Z"
+              "Title": "login.html",
+              "DocumentMoniker": "D:\\Projects_Kursayin\\UniversityBookingSystemLast\\frontend\\login.html",
+              "RelativeDocumentMoniker": "frontend\\login.html",
+              "ToolTip": "D:\\Projects_Kursayin\\UniversityBookingSystemLast\\frontend\\login.html",
+              "RelativeToolTip": "frontend\\login.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFUAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2025-10-27T06:57:09.16Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "IBookingService.cs",
-              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\UniversityBookingSystem\\Services\\IBookingService.cs",
-              "RelativeDocumentMoniker": "Services\\IBookingService.cs",
-              "ToolTip": "C:\\Users\\HP\\Desktop\\UniversityBookingSystem\\Services\\IBookingService.cs",
-              "RelativeToolTip": "Services\\IBookingService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAkAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-14T05:54:09.111Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "BookingService.cs",
-              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\UniversityBookingSystem\\Services\\BookingService.cs",
-              "RelativeDocumentMoniker": "Services\\BookingService.cs",
-              "ToolTip": "C:\\Users\\HP\\Desktop\\UniversityBookingSystem\\Services\\BookingService.cs",
-              "RelativeToolTip": "Services\\BookingService.cs",
-              "ViewState": "AgIAAO0AAAAAAAAAAAAawPkAAAAzAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-14T05:53:45.705Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 11,
-              "Title": "Create.cshtml",
-              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\UniversityBookingSystem\\Views\\Booking\\Create.cshtml",
-              "RelativeDocumentMoniker": "Views\\Booking\\Create.cshtml",
-              "ToolTip": "C:\\Users\\HP\\Desktop\\UniversityBookingSystem\\Views\\Booking\\Create.cshtml",
-              "RelativeToolTip": "Views\\Booking\\Create.cshtml",
-              "ViewState": "AgIAAGMAAAAAAAAAAAAAAGwAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-10-14T05:37:58.612Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 12,
-              "Title": "DbInitializer.cs",
-              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\UniversityBookingSystem\\Data\\DbInitializer.cs",
-              "RelativeDocumentMoniker": "Data\\DbInitializer.cs",
-              "ToolTip": "C:\\Users\\HP\\Desktop\\UniversityBookingSystem\\Data\\DbInitializer.cs",
-              "RelativeToolTip": "Data\\DbInitializer.cs",
-              "ViewState": "AgIAAMYAAAAAAAAAAAAAAMYAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-15T17:22:18.25Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 13,
-              "Title": "Equipment.cs",
-              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\UniversityBookingSystem\\Models\\Equipment.cs",
-              "RelativeDocumentMoniker": "Models\\Equipment.cs",
-              "ToolTip": "C:\\Users\\HP\\Desktop\\UniversityBookingSystem\\Models\\Equipment.cs",
-              "RelativeToolTip": "Models\\Equipment.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-15T17:36:53.642Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 14,
-              "Title": "booking.js",
-              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\UniversityBookingSystem\\wwwroot\\js\\booking.js",
-              "RelativeDocumentMoniker": "wwwroot\\js\\booking.js",
-              "ToolTip": "C:\\Users\\HP\\Desktop\\UniversityBookingSystem\\wwwroot\\js\\booking.js",
-              "RelativeToolTip": "wwwroot\\js\\booking.js",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAACwAAAAbAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
-              "WhenOpened": "2025-10-14T05:38:33.281Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 15,
-              "Title": "BookingController.cs",
-              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\UniversityBookingSystem\\Controllers\\BookingController.cs",
-              "RelativeDocumentMoniker": "Controllers\\BookingController.cs",
-              "ToolTip": "C:\\Users\\HP\\Desktop\\UniversityBookingSystem\\Controllers\\BookingController.cs",
-              "RelativeToolTip": "Controllers\\BookingController.cs",
-              "ViewState": "AgIAAB0AAAAAAAAAAAAcwCgAAAAmAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-14T05:36:59.025Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 16,
-              "Title": "ApplicationDbContext.cs",
-              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\UniversityBookingSystem\\Data\\ApplicationDbContext.cs",
-              "RelativeDocumentMoniker": "Data\\ApplicationDbContext.cs",
-              "ToolTip": "C:\\Users\\HP\\Desktop\\UniversityBookingSystem\\Data\\ApplicationDbContext.cs",
-              "RelativeToolTip": "Data\\ApplicationDbContext.cs",
-              "ViewState": "AgIAAAkAAAAAAAAAAAAAABkAAABKAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-14T05:36:31.168Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 17,
-              "Title": "ClassroomEquipment.cs",
-              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\UniversityBookingSystem\\Models\\ClassroomEquipment.cs",
-              "RelativeDocumentMoniker": "Models\\ClassroomEquipment.cs",
-              "ToolTip": "C:\\Users\\HP\\Desktop\\UniversityBookingSystem\\Models\\ClassroomEquipment.cs",
-              "RelativeToolTip": "Models\\ClassroomEquipment.cs",
-              "ViewState": "AgIAABgAAAAAAAAAAAAowCUAAAAyAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-14T05:35:56.817Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 18,
-              "Title": "Classroom.cs",
-              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\UniversityBookingSystem\\Models\\Classroom.cs",
-              "RelativeDocumentMoniker": "Models\\Classroom.cs",
-              "ToolTip": "C:\\Users\\HP\\Desktop\\UniversityBookingSystem\\Models\\Classroom.cs",
-              "RelativeToolTip": "Models\\Classroom.cs",
-              "ViewState": "AgIAABIAAAAAAAAAAAAYwCMAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-14T05:35:30.614Z"
+              "DocumentIndex": 0,
+              "Title": "index.html",
+              "DocumentMoniker": "D:\\Projects_Kursayin\\UniversityBookingSystemLast\\frontend\\index.html",
+              "RelativeDocumentMoniker": "frontend\\index.html",
+              "ToolTip": "D:\\Projects_Kursayin\\UniversityBookingSystemLast\\frontend\\index.html",
+              "RelativeToolTip": "frontend\\index.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEsAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2025-10-27T06:57:01.466Z",
+              "EditorCaption": ""
             }
           ]
         }

@@ -1,0 +1,83 @@
+/* Base adjustments copied from Views\Shared\_Layout.cshtml.css and enhanced for the static snapshot */
+
+:root{
+  --metaclass-blue: #1b6ec2;
+  --metaclass-orange: #ff8a00;
+  --muted: #6c757d;
+}
+
+/* Navbar / brand */
+.metaclass-navbar .brand-text{
+  font-weight: 700;
+  color: var(--metaclass-blue);
+  letter-spacing: 1px;
+}
+
+/* Buttons */
+.btn-metaclass-orange{
+  background: var(--metaclass-orange);
+  color: #fff;
+  border: none;
+}
+.btn-metaclass-orange:hover{ opacity: .9; }
+
+.btn-metaclass-blue{
+  background: var(--metaclass-blue);
+  color: #fff;
+  border: none;
+}
+
+/* Hero */
+.hero-section{
+  padding: 4rem 0;
+  background: linear-gradient(180deg, #f8fafc, #ffffff 60%);
+  text-align: center;
+}
+.hero-logo{ max-width: 200px; margin-bottom: 1.5rem; }
+.hero-title{ font-size: 2.25rem; margin-bottom: .5rem; }
+.hero-subtitle{ color: var(--muted); margin-bottom: 1rem; }
+
+/* Feature cards */
+.feature-card{
+  padding: 2rem;
+  border-radius: .5rem;
+  box-shadow: 0 6px 18px rgba(9,30,66,.06);
+  background: #fff;
+}
+.feature-icon{ font-size: 2rem; color: var(--metaclass-blue); margin-bottom: .5rem; }
+
+/* Footer */
+.metaclass-footer{
+  background: var(--metaclass-blue);
+  color: #fff;
+  padding: 1.25rem 0;
+  margin-top: 3rem;
+}
+
+/* Login */
+.login-page{ background: #f3f6fb; min-height: 100vh; display: flex; align-items: center; justify-content: center; flex-direction: column; }
+.login-container{ width: 100%; max-width: 420px; padding: 2rem 1rem; }
+.login-card{ background: #fff; padding: 2rem; border-radius: .5rem; box-shadow: 0 6px 20px rgba(9,30,66,.08); }
+.logo-container img{ max-width: 120px; display: block; margin: 0 auto 1rem; }
+.login-title{ text-align: center; margin-bottom: .25rem; }
+.login-subtitle{ text-align: center; color: var(--muted); margin-bottom: 1.25rem; }
+.btn-login{ background: var(--metaclass-blue); color: #fff; border: none; }
+
+/* Admin cards */
+.admin-action-card{
+  display:block; padding:1.75rem; text-align:center; background:#fff; border-radius:.5rem; color:inherit; text-decoration:none;
+  box-shadow: 0 6px 18px rgba(9,30,66,.06);
+}
+.admin-action-card h4{ margin-top: .5rem; }
+
+/* Small helpers */
+.text-metaclass-blue{ color: var(--metaclass-blue) !important; }
+.text-metaclass-orange{ color: var(--metaclass-orange) !important; }
+
+/* Original small file additions */
+a.navbar-brand { white-space: normal; text-align: center; word-break: break-all; }
+a { color: #0077cc; }
+.btn-primary { color: #fff; background-color: #1b6ec2; border-color: #1861ac; }
+.border-top { border-top: 1px solid #e5e5e5; }
+.border-bottom { border-bottom: 1px solid #e5e5e5; }
+.box-shadow { box-shadow: 0 .25rem .75rem rgba(0, 0, 0, .05); }

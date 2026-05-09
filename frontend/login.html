@@ -1,0 +1,86 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Login - MetaClass</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet"/>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet"/>
+  <link href="css/site-enhanced.css" rel="stylesheet"/>
+</head>
+<body class="login-page">
+  <div class="login-container">
+    <div class="login-card">
+      <div class="logo-container">
+        <img src="images/logo.png" alt="MetaClass Logo" />
+      </div>
+
+      <h2 class="login-title">Welcome Back</h2>
+      <p class="login-subtitle">Sign in to access your account</p>
+
+      <form id="loginForm" action="#" method="post">
+        <div id="validationSummary" class="alert alert-danger d-none" role="alert"></div>
+
+        <div class="mb-3">
+          <label class="form-label fw-semibold">Email Address</label>
+          <div class="input-group">
+            <span class="input-group-text"><i class="fas fa-envelope"></i></span>
+            <input name="email" class="form-control" placeholder="your.email@metaclass.am" required />
+          </div>
+        </div>
+
+        <div class="mb-3">
+          <label class="form-label fw-semibold">Password</label>
+          <div class="input-group">
+            <span class="input-group-text"><i class="fas fa-lock"></i></span>
+            <input name="password" type="password" class="form-control" placeholder="Enter your password" required />
+          </div>
+        </div>
+
+        <div class="mb-4 form-check">
+          <input id="remember" class="form-check-input" type="checkbox" />
+          <label class="form-check-label" for="remember">Remember me on this device</label>
+        </div>
+
+        <button type="submit" class="btn btn-login w-100">
+          <i class="fas fa-sign-in-alt me-2"></i> Sign In
+        </button>
+      </form>
+
+      <div class="info-box">
+        <h6><i class="fas fa-info-circle"></i> Default Credentials</h6>
+        <p><strong>Admin:</strong> admin@metaclass.am / Admin@123</p>
+        <p><strong>Teacher:</strong> teacher1@metaclass.am / Teacher@123</p>
+        <small class="text-muted">⚠️ You must change password on first login</small>
+      </div>
+    </div>
+
+    <p class="copyright">
+      &copy; <span id="year2"></span> MetaClass University Booking System<br>
+      <small>Powered by MetaClass Technology</small>
+    </p>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://code.jquery.com/jquery-3.7.0.min.js"></script>
+  <script src="js/site.js"></script>
+
+  <script>
+    // simple local client-side "login" mock to demonstrate behavior
+    document.getElementById('loginForm').addEventListener('submit', function(e){
+      e.preventDefault();
+      // naive validation demo
+      const email = this.email.value.trim();
+      const pass = this.password.value.trim();
+      if(!email || !pass){
+        const s = document.getElementById('validationSummary');
+        s.classList.remove('d-none');
+        s.textContent = 'Please enter email and password.';
+        return;
+      }
+      // redirect to bookings page for demo
+      window.location.href = 'bookings.html';
+    });
+  </script>
+</body>
+</html>
